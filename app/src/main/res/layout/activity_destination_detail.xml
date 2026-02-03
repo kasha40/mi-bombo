@@ -4,7 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_color">
+    android:background="?attr/backgroundColor">
 
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
@@ -15,7 +15,7 @@
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@color/primary_color"
+            android:background="?attr/colorPrimary"
             app:title="Detail Destinasi"
             app:titleTextColor="@android:color/white" />
 
@@ -26,6 +26,7 @@
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
         app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        app:cardBackgroundColor="?attr/surfaceColor"
         app:cardCornerRadius="8dp"
         app:cardElevation="4dp">
 
@@ -42,7 +43,7 @@
                 android:text="Nama Destinasi"
                 android:textSize="22sp"
                 android:textStyle="bold"
-                android:textColor="@color/primary_color"
+                android:textColor="?attr/colorPrimary"
                 android:layout_marginBottom="8dp" />
 
             <TextView
@@ -51,7 +52,7 @@
                 android:layout_height="wrap_content"
                 android:text="Deskripsi destinasi"
                 android:textSize="14sp"
-                android:textColor="@color/black"
+                android:textColor="?attr/textPrimaryColor"
                 android:lineSpacingExtra="4dp"
                 android:layout_marginBottom="12dp" />
 
@@ -59,9 +60,9 @@
                 android:id="@+id/textCoordinates"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Posisi: -8.4095, 115.1889"
+                android:text="Koordinat: -8.4095, 115.1889"
                 android:textSize="12sp"
-                android:textColor="@android:color/darker_gray"
+                android:textColor="?attr/textSecondaryColor"
                 android:layout_marginBottom="16dp" />
 
             <TextView
@@ -70,7 +71,7 @@
                 android:text="Peta Lokasi"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="@color/black"
+                android:textColor="?attr/textPrimaryColor"
                 android:layout_marginBottom="8dp" />
 
         </LinearLayout>
@@ -90,8 +91,8 @@
         android:layout_height="wrap_content"
         android:layout_gravity="end|bottom"
         android:layout_margin="16dp"
-        android:src="@android:drawable/ic_menu_share"
-        app:backgroundTint="@color/primary_color"
-        app:tint="@android:color/white" />
+        android:src="@drawable/ic_share"
+        android:tint="@android:color/white"
+        app:backgroundTint="?attr/colorPrimary" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

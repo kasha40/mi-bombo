@@ -1,14 +1,21 @@
 package com.rio.dewata.fragments
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.TextView
 import androidx.fragment.app.Fragment
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import com.rio.dewata.DestinationDetailActivity
+import com.rio.dewata.adapter.DestinationAdapter
+import com.rio.dewata.data.DestinationsData
 import com.rio.dewata.R
 
 class DestinationFragment : Fragment() {
+
+    private lateinit var recyclerView: RecyclerView
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -21,20 +28,30 @@ class DestinationFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        setupDestinationList(view)
+        recyclerView = view.findViewById(R.id.recyclerViewDestinations)
+        setupRecyclerView()
     }
 
-    private fun setupDestinationList(view: View) {
-        view.findViewById<TextView>(R.id.textDestination1).text = getString(R.string.gwk_title)
-        view.findViewById<TextView>(R.id.textDesc1).text = getString(R.string.gwk_desc)
+    private fun setupRecyclerView() {
+        val destinationAdapter = DestinationAdapter(DestinationsData.destinations) { destination ->
+            openDestinationDetail(destination)
+        }
 
-        view.findViewById<TextView>(R.id.textDestination2).text = getString(R.string.kuta_title)
-        view.findViewById<TextView>(R.id.textDesc2).text = getString(R.string.kuta_desc)
+        recyclerView.apply {
+            layoutManager = LinearLayoutManager(requireContext())
+            adapter = destinationAdapter
+            setHasFixedSize(true)
+        }
+    }
 
-        view.findViewById<TextView>(R.id.textDestination3).text = getString(R.string.uluwatu_title)
-        view.findViewById<TextView>(R.id.textDesc3).text = getString(R.string.uluwatu_desc)
-
-        view.findViewById<TextView>(R.id.textDestination4).text = getString(R.string.tanahlot_title)
-        view.findViewById<TextView>(R.id.textDesc4).text = getString(R.string.tanahlot_desc)
+    private fun openDestinationDetail(destination: com.rio.dewata.model.Destination) {
+        val intent = Intent(requireContext(), DestinationDetailActivity::class.java).apply {
+            putExtra("DESTINATION_ID", destination.id)
+            putExtra("DESTINATION_NAME", destination.name)
+            putExtra("DESTINATION_DESC", destination.description)
+            putExtra("DESTINATION_LAT", destination.latitude)
+            putExtra("DESTINATION_LNG", destination.longitude)
+        }
+        startActivity(intent)
     }
 }

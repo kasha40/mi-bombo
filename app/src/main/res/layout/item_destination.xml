@@ -6,6 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="8dp"
+    app:cardBackgroundColor="?attr/surfaceColor"
     app:cardCornerRadius="8dp"
     app:cardElevation="4dp"
     app:cardUseCompatPadding="true">
@@ -21,10 +22,9 @@
             android:layout_width="80dp"
             android:layout_height="80dp"
             android:scaleType="centerCrop"
-            android:background="@color/teal_200"
-            android:src="@drawable/ic_home"
-            android:contentDescription="Gambar destinasi"
-            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.CornerSize8" />
+            android:background="?attr/colorSecondary"
+            android:src="@drawable/ic_placeholder"
+            android:contentDescription="Gambar destinasi" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -40,7 +40,7 @@
                 android:text="Nama Destinasi"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="@color/black"
+                android:textColor="?attr/textPrimaryColor"
                 android:maxLines="1"
                 android:ellipsize="end" />
 
@@ -50,7 +50,7 @@
                 android:layout_height="wrap_content"
                 android:text="Deskripsi destinasi"
                 android:textSize="14sp"
-                android:textColor="@android:color/darker_gray"
+                android:textColor="?attr/textSecondaryColor"
                 android:maxLines="2"
                 android:ellipsize="end"
                 android:layout_marginTop="4dp" />
@@ -60,7 +60,7 @@
                 android:layout_height="wrap_content"
                 android:text="Klik untuk lihat di peta"
                 android:textSize="12sp"
-                android:textColor="@color/primary_color"
+                android:textColor="?attr/colorPrimary"
                 android:layout_marginTop="8dp" />
 
         </LinearLayout>

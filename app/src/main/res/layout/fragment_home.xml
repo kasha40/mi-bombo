@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_color">
+    android:background="?attr/backgroundColor">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -16,10 +16,11 @@
             android:id="@+id/textTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center"
+            android:text="Dewata"
             android:textSize="32sp"
             android:textStyle="bold"
-            android:textColor="@color/primary_color"
+            android:gravity="center"
+            android:textColor="?attr/colorPrimary"
             android:layout_marginVertical="20dp"
             tools:text="Dewata" />
 
@@ -30,100 +31,67 @@
             android:gravity="center"
             android:textSize="16sp"
             android:layout_marginBottom="20dp"
-            android:textColor="@color/black"
-            tools:text="Selamat datang di Pulau Dewata" />
+            android:textColor="?attr/textPrimaryColor"
+            tools:text="Selamat datang di Dewata" />
 
+        <!-- Image 1 -->
         <ImageView
             android:id="@+id/imagePlaceholder1"
             android:layout_width="match_parent"
             android:layout_height="200dp"
-            android:src="@drawable/kuta"
+            android:src="@drawable/ic_placeholder"
             android:scaleType="centerCrop"
-            android:background="@color/teal_200"
+            android:background="?attr/colorSecondary"
             android:layout_marginBottom="16dp"
-            android:contentDescription="Tempat wisata Bali" />
+            android:contentDescription="Tempat wisata Bali 1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pantai Kuta"
+            android:text="Pantai Bali"
             android:textSize="18sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp"
-            android:textColor="@color/black" />
+            android:textColor="?attr/textPrimaryColor" />
 
+        <!-- Image 2 -->
         <ImageView
             android:id="@+id/imagePlaceholder2"
             android:layout_width="match_parent"
             android:layout_height="200dp"
-            android:src="@drawable/besakih"
+            android:src="@drawable/ic_placeholder"
             android:scaleType="centerCrop"
-            android:background="@color/teal_200"
+            android:background="?attr/colorSecondary"
             android:layout_marginBottom="16dp"
-            android:contentDescription="Tempat wisata Bali" />
+            android:contentDescription="Tempat wisata Bali 2" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pura Besakih"
+            android:text="Pura Bali"
             android:textSize="18sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp"
-            android:textColor="@color/black" />
+            android:textColor="?attr/textPrimaryColor" />
 
+        <!-- Image 3 -->
         <ImageView
             android:id="@+id/imagePlaceholder3"
             android:layout_width="match_parent"
             android:layout_height="200dp"
-            android:src="@drawable/uluwatu"
+            android:src="@drawable/ic_placeholder"
             android:scaleType="centerCrop"
-            android:background="@color/teal_200"
+            android:background="?attr/colorSecondary"
             android:layout_marginBottom="20dp"
-            android:contentDescription="Tempat wisata Bali" />
+            android:contentDescription="Tempat wisata Bali 3" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Uluwatu"
+            android:text="Wisata Budaya Bali"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@color/black" />
-
-        <ImageView
-            android:id="@+id/imagePlaceholder4"
-            android:layout_width="match_parent"
-            android:layout_height="200dp"
-            android:src="@drawable/gwk"
-            android:scaleType="centerCrop"
-            android:background="@color/teal_200"
-            android:layout_marginBottom="20dp"
-            android:contentDescription="Tempat wisata Bali" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Garuda Wisnu Kencana"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="@color/black" />
-
-        <ImageView
-            android:id="@+id/imagePlaceholder5"
-            android:layout_width="match_parent"
-            android:layout_height="200dp"
-            android:src="@drawable/tanahlot"
-            android:scaleType="centerCrop"
-            android:background="@color/teal_200"
-            android:layout_marginBottom="20dp"
-            android:contentDescription="Tempat wisata Bali" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Tanah Lot"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="@color/black" />
+            android:textColor="?attr/textPrimaryColor" />
 
     </LinearLayout>
 </ScrollView>
