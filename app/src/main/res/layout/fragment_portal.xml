@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textPortalTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Portal Media Sosial"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/primary_color"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Instagram -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonInstagram"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@android:drawable/ic_menu_share"
+            android:drawablePadding="8dp"
+            android:gravity="start|center_vertical"
+            android:padding="16dp"
+            app:backgroundTint="@color/purple_500"
+            app:cornerRadius="8dp"
+            tools:text="Instagram" />
+
+        <!-- Facebook -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonFacebook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@android:drawable/ic_menu_share"
+            android:drawablePadding="8dp"
+            android:gravity="start|center_vertical"
+            android:padding="16dp"
+            app:backgroundTint="@color/primary_color"
+            app:cornerRadius="8dp"
+            tools:text="Facebook" />
+
+        <!-- YouTube -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonYoutube"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@android:drawable/ic_menu_share"
+            android:drawablePadding="8dp"
+            android:gravity="start|center_vertical"
+            android:padding="16dp"
+            app:backgroundTint="@color/secondary_color"
+            app:cornerRadius="8dp"
+            tools:text="YouTube" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Klik tombol di atas untuk mengunjungi media sosial saya"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>

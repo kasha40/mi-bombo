@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.rio.dewata.fragments.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_destination"
+        android:name="com.rio.dewata.fragments.DestinationFragment"
+        android:label="@string/title_destination"
+        tools:layout="@layout/fragment_destination" />
+
+    <fragment
+        android:id="@+id/navigation_portal"
+        android:name="com.rio.dewata.fragments.PortalFragment"
+        android:label="@string/title_portal"
+        tools:layout="@layout/fragment_portal" />
+
+    <fragment
+        android:id="@+id/navigation_about"
+        android:name="com.rio.dewata.fragments.AboutFragment"
+        android:label="@string/title_about"
+        tools:layout="@layout/fragment_about" />
+</navigation>

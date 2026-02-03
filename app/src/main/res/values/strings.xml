@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Dewata</string>
+
+    <!-- Navigation -->
+    <string name="title_home">Home</string>
+    <string name="title_destination">Destinasi</string>
+    <string name="title_portal">Portal</string>
+    <string name="title_about">Tentang</string>
+
+    <!-- Home -->
+    <string name="app_title">Dewata</string>
+    <string name="welcome_message">Selamat datang di Dewata - Aplikasi Panduan Wisata Bali</string>
+
+    <!-- Portal -->
+    <string name="portal_title">Hubungi Kami</string>
+    <string name="instagram">Instagram</string>
+    <string name="facebook">Facebook</string>
+    <string name="youtube">YouTube</string>
+
+    <!-- About -->
+    <string name="about_title">Tentang Aplikasi</string>
+    <string name="about_description">Dewata adalah aplikasi untuk melihat-lihat tempat wisata di Bali. Aplikasi ini menyediakan informasi tentang berbagai destinasi wisata populer di Bali, mulai dari pantai, pura, hingga atraksi budaya. Nikmati keindahan Bali melalui aplikasi kami!</string>
+    <string name="version">Versi 1.0</string>
+    <string name="developer">Dikembangkan oleh Rio</string>
+</resources>
